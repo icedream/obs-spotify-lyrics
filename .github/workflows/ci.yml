@@ -43,7 +43,9 @@ jobs:
         with:
           go-version-file: 'go.mod'
       - name: Install libobs-dev
-        run: sudo apt-get install -y libobs-dev
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libobs-dev
       # Deliberately the distro libobs, not the pinned SDK: many Linux installs
       # build against their package, and this keeps that compile path covered.
       - name: Build OBS plugin
