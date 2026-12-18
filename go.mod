@@ -11,8 +11,8 @@ require (
 	github.com/stoewer/go-strcase v1.4.0
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli-altsrc/v3 v3.1.0
-	github.com/urfave/cli/v3 v3.15.0
-	golang.org/x/crypto v0.61.0
+	github.com/urfave/cli/v3 v3.16.0
+	golang.org/x/crypto v0.62.0
 	golang.org/x/mod v0.44.0
 	golang.org/x/sys v0.51.0
 	modernc.org/sqlite v1.64.0
